@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Renstra Extractor AI",
+  "description": "AI-powered tool to extract Strategic Objectives, KPIs, and Programs from Renstra (Strategic Plan) PDF documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI Data Extraction",
+    "PDF Analysis"
+  ]
+}
